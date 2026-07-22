@@ -1,0 +1,73 @@
+[
+  {
+    "file_name": "product_launch.txt",
+    "title": "Product Launch",
+    "word_count": 71,
+    "sentence_count": 6,
+    "summary": "Product Launch Update The team is preparing to launch the patient appointment feature next month. Early testers said the booking process is easy to understand, but they also requested clearer cancellation instructions.",
+    "sentiment": "positive",
+    "themes": [
+      "launch",
+      "update",
+      "feature",
+      "before",
+      "product",
+      "preparing"
+    ],
+    "risks": [
+      "A risk is that hospital staff may not be trained before the first release."
+    ],
+    "action_items": [
+      "Product Launch Update The team is preparing to launch the patient appointment feature next month.",
+      "The design team should update the help text before launch.",
+      "The engineering team must complete final testing by Friday."
+    ]
+  },
+  {
+    "file_name": "security_review.txt",
+    "title": "Security Review",
+    "word_count": 59,
+    "sentence_count": 5,
+    "summary": "Security Review Notes The review found that role-based access is working for doctors, nurses, and reception staff. This is important because billing records contain sensitive patient and financial information.",
+    "sentiment": "neutral",
+    "themes": [
+      "review",
+      "billing",
+      "security",
+      "notes",
+      "found",
+      "role"
+    ],
+    "risks": [
+      "However, audit log coverage is incomplete for billing changes.",
+      "This is important because billing records contain sensitive patient and financial information."
+    ],
+    "action_items": [
+      "The team needs to add tracking for edited invoices, deleted payments, and manually adjusted discounts.",
+      "A high priority action is to test authorization rules before production deployment."
+    ]
+  },
+  {
+    "file_name": "support_feedback.txt",
+    "title": "Support Feedback",
+    "word_count": 67,
+    "sentence_count": 6,
+    "summary": "Customer Support Feedback Support tickets increased this week because some users could not find their lab results. The main concern is confusion around the difference between pending and completed lab results.",
+    "sentiment": "neutral",
+    "themes": [
+      "results",
+      "support",
+      "lab",
+      "appear",
+      "after",
+      "customer"
+    ],
+    "risks": [
+      "The main concern is confusion around the difference between pending and completed lab results."
+    ],
+    "action_items": [
+      "The product should explain that results only appear after review by a clinician.",
+      "The documentation team should publish a short guide."
+    ]
+  }
+]

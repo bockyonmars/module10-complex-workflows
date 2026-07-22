@@ -1,0 +1,3 @@
+Security Review Notes
+
+The review found that role-based access is working for doctors, nurses, and reception staff. However, audit log coverage is incomplete for billing changes. The team needs to add tracking for edited invoices, deleted payments, and manually adjusted discounts. This is important because billing records contain sensitive patient and financial information. A high priority action is to test authorization rules before production deployment.

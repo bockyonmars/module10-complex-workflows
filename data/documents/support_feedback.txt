@@ -1,0 +1,3 @@
+Customer Support Feedback
+
+Support tickets increased this week because some users could not find their lab results. Several patients expected results to appear immediately after the sample was collected. The product should explain that results only appear after review by a clinician. A positive finding is that users like the appointment reminders. The main concern is confusion around the difference between pending and completed lab results. The documentation team should publish a short guide.

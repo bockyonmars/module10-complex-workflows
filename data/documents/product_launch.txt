@@ -1,0 +1,3 @@
+Product Launch Update
+
+The team is preparing to launch the patient appointment feature next month. The feature allows patients to search for available doctors, book a visit, and receive confirmation immediately. Early testers said the booking process is easy to understand, but they also requested clearer cancellation instructions. The design team should update the help text before launch. The engineering team must complete final testing by Friday. A risk is that hospital staff may not be trained before the first release.
