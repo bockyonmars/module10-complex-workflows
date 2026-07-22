@@ -69,21 +69,3 @@ This creates:
 output/analysis_results.json
 output/workflow_report.md
 ```
-
-## What to Submit
-
-Run the workflow before pushing to GitHub.
-
-Submit:
-
-```text
-document_workflow.py
-workflow_diagram.mmd
-README.md
-requirements.txt
-data/documents/
-output/analysis_results.json
-output/workflow_report.md
-```
-
-Do not upload `.venv`.
